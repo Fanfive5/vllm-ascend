@@ -1,0 +1,19 @@
+dlp-probe.txt
+  s_52cbe1aafc403d::t_91e6163dbbcb3a 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5+huawei.3",
+  "base_commit_sha": "c3a49db4e97b04ae63d1b6513aaea7b53e3138ef",
+  "prompts": {},
+  "sessions": {
+    "s_52cbe1aafc403d": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a29678-6f94-7911-b6e4-725014556399",
+        "model": "baidu/kimi-k3.1-pro"
+      },
+      "human_author": "Fanfive5 <wf337845818@gmail.com>"
+    }
+  }
+}
